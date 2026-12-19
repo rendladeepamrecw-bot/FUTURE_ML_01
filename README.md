@@ -4,18 +4,21 @@
 **Task 1: Sales & Demand Forecasting**
 
 ## Project Overview
+
 This project uses historical retail transaction data to analyze sales patterns and predict daily sales using Machine Learning.
 
 A Random Forest Regressor is trained using time-based and historical sales features to forecast daily sales.
 
 ## Dataset
-- Dataset: Online Retail Dataset
-- Original records: 541,909
-- Original columns: 8
-- Cleaned records: 524,878
-- Daily records after filling missing dates: 374
+
+- **Dataset:** Online Retail Dataset
+- **Original records:** 541,909
+- **Original columns:** 8
+- **Cleaned records:** 524,878
+- **Daily records after filling missing dates:** 374
 
 ## Technologies Used
+
 - Python
 - Pandas
 - NumPy
@@ -25,6 +28,7 @@ A Random Forest Regressor is trained using time-based and historical sales featu
 - VS Code
 
 ## Project Workflow
+
 1. Load the retail dataset.
 2. Check missing values and duplicate records.
 3. Clean transaction data.
@@ -42,6 +46,7 @@ A Random Forest Regressor is trained using time-based and historical sales featu
 15. Export prediction results and evaluation metrics.
 
 ## Features Used
+
 - Year
 - Month
 - Day
@@ -52,9 +57,11 @@ A Random Forest Regressor is trained using time-based and historical sales featu
 - Rolling_Mean_7
 
 ## Model Used
-Random Forest Regressor
+
+**Random Forest Regressor**
 
 Parameters:
+
 - n_estimators = 200
 - max_depth = 10
 - random_state = 42
@@ -69,6 +76,7 @@ Parameters:
 | R² Score | 0.3992 |
 
 ## Project Outputs
+
 - Daily sales dataset
 - Daily sales trend chart
 - Feature-engineered dataset
@@ -80,23 +88,33 @@ Parameters:
 ## How to Run the Project
 
 ### 1. Clone the repository
+
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/rendladeepamrecw-bot/FUTURE_ML_01.git
 ```
 
-### 2. Install dependencies
+### 2. Open the project folder
+
+```bash
+cd FUTURE_ML_01
+```
+
+### 3. Install dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Run the project
+### 4. Run the project
+
 ```bash
 python main.py
 ```
 
 ## Project Structure
+
 ```text
-Future_Interns_ML/
+FUTURE_ML_01/
 │
 ├── dataset/
 │   └── Online Retail.xlsx
@@ -118,6 +136,11 @@ Future_Interns_ML/
 ```
 
 ## Conclusion
-This project demonstrates data preprocessing, exploratory analysis, feature engineering, machine learning model training, evaluation, and sales forecasting using Python.
 
-Developed as part of the Future Interns Machine Learning Internship Program.
+This project demonstrates data preprocessing, exploratory data analysis, feature engineering, machine learning model training, evaluation, and sales forecasting using Python.
+
+Developed as part of the **Future Interns Machine Learning Internship Program**.
+
+## GitHub Repository
+
+https://github.com/rendladeepamrecw-bot/FUTURE_ML_01
